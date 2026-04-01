@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Anasayfa - WerdyMC</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  height: 100vh;
+  background: linear-gradient(135deg, #4b0082, #000000);
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  padding: 15px 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 25px;
+  font-size: 18px;
+}
+
+.navbar a:hover {
+  color: cyan;
+}
+
+/* ORTA */
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* LOGO */
+.main img {
+  width: 280px;
+  height: 280px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 25px cyan);
+}
+
+/* BUTON */
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: cyan;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: white;
+}
+
+/* FOOTER */
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: black;
+  text-align: center;
+  padding: 10px;
+  color: gray;
+}
+</style>
+
+</head>
+<body>
+
+<div class="navbar">
+  <a href="index.html">Anasayfa</a>
+  <a href="hakkimizda.html">Hakkımızda</a>
+  <a href="youtube.html">YouTube</a>
+</div>
+
+<div class="main">
+  <img src="logo.png">
+
+  <!-- BUTON -->
+  <button class="btn" onclick="window.location.href='error.html'">
+    Tıkla
+  </button>
+</div>
+
+<div class="footer">
+  © 2026 WerdyMC
+</div>
+
+</body>
+</html>
